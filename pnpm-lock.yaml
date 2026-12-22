@@ -330,8 +330,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@hono/aws-lambda':
-        specifier: 1.0.0
-        version: 1.0.0(hono@4.13.13)
+        specifier: 1.0.3
+        version: 1.0.3(hono@4.13.13)
       '@smithy/signature-v4':
         specifier: 5.7.4
         version: 5.7.4
@@ -2227,11 +2227,11 @@ packages:
   '@fontsource/shippori-mincho@5.3.0':
     resolution: {integrity: sha512-S41kRxQuubAaYss+LeXu0IOc02RQwsPaJbR1cWZx4VV15hXaYZViH3WAve9HpDVFqKYd/BVk86Bg7lp9ytV3KQ==}
 
-  '@hono/aws-lambda@1.0.0':
-    resolution: {integrity: sha512-9BbwTKwM0kLrEA6UH2i2BZhxTWrhDozRTp0y0GKKA+JedalgQ0Rw/7fnL8x0lc8EnXJQRvwRu2Nn78zNwMRODQ==}
+  '@hono/aws-lambda@1.0.3':
+    resolution: {integrity: sha512-EIj0KgAhUXtd2tIIWDyql9nEwFer+DzliaSW9lKA+zlkKnxR6NmzgGZgbctiDhH5yrzEWRBayFu7beR6BYM35A==}
     engines: {node: '>=16.9.0'}
     peerDependencies:
-      hono: '>=4.13.9'
+      hono: '>=4.13.9 || ^5.0.0-0'
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -6341,7 +6341,7 @@ snapshots:
 
   '@fontsource/shippori-mincho@5.3.0': {}
 
-  '@hono/aws-lambda@1.0.0(hono@4.13.13)':
+  '@hono/aws-lambda@1.0.3(hono@4.13.13)':
     dependencies:
       hono: 4.13.13
 

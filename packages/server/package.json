@@ -23,7 +23,7 @@
     "@aws-sdk/credential-provider-node": "3.972.85",
     "@aws-sdk/lib-dynamodb": "3.1149.0",
     "@bar/core": "workspace:*",
-    "@hono/aws-lambda": "1.0.0",
+    "@hono/aws-lambda": "1.0.3",
     "@smithy/signature-v4": "5.7.4",
     "dynamodb-toolbox": "2.11.0",
     "hono": "4.13.13",
